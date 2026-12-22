@@ -1,0 +1,14 @@
+# EXTRAS (heavier or platform-specific; install one at a time:  pip install <name>)
+gpytorch
+pyro-ppl
+pymc
+GPy
+geostatsmodels
+surfquake        # imported as surfquakecore; pulls tensorflow + PyQt5 (large)
+mayavi           # needs VTK + a GUI toolkit
+napari[all]      # needs a display
+jupyter
+paho-mqtt         # live MQTT source
+cartopy
+zfpy
+kaleido

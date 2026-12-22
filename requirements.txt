@@ -1,0 +1,30 @@
+# CORE: installs cleanly on Windows/macOS/Linux, Python 3.10-3.13. Run:  pip install -r requirements.txt
+streamlit>=1.50   # tested with 1.65 (uses width="stretch")
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+plotly
+matplotlib
+seaborn
+altair
+lasio
+segyio
+openpyxl
+pyproj
+gstools
+pykrige
+scikit-gstat
+pyvista
+vtk
+obspy
+seismic-zfp
+cvxpy
+optuna
+mapie
+numba
+rasterio
+requests
+statsmodels
+Pillow
