@@ -1,4 +1,14 @@
 """SOKU-GEO v9 - application shell: authentication, theme, grouped navigation.  Run:  python -m streamlit run app.py"""
+
+import os
+import sys
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+
+from core import auth, ui, pages, style
 import os, sys, runpy
 os.environ.setdefault("MPLBACKEND", "Agg")              # a GUI backend (Tk/Qt/macOS) used from Streamlit's script thread can kill the process
 os.environ.setdefault("KMP_DUPLICATE_LIB_OK", "TRUE")   # duplicate OpenMP runtimes (torch + scikit-learn) abort the process otherwise
