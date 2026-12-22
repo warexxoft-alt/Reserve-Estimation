@@ -1,0 +1,28 @@
+library,import,version,status,check,seconds
+seaborn,seaborn,0.13.2,OK,call ok,0.83
+vtk (VTP),vtk,9.7.2,OK,sphere pts=50,0.45
+pyvista,pyvista,0.49.3,OK,vtp round-trip pts=842,0.16
+segyio,segyio,,OK,traces=9,0.0
+seismic-zfp,seismic_zfp,0.5.1,OK,module ok,0.0
+obspy,obspy,1.5.2,OK,Trace filter ok,0.09
+surfquake (surfquakecore),surfquakecore,,OK,call ok,0.0
+cvxpy,cvxpy,1.9.4,OK,obj=0.542,0.12
+optuna,optuna,5.1.0,OK,best=0.0002,0.03
+altair,altair,6.4.0,OK,call ok,0.17
+mapie,mapie,1.6.0,OK,SplitConformalRegressor ok,0.25
+pykrige,pykrige,1.7.3,OK,OK ok,0.07
+scikit-gstat,skgstat,1.0.27,OK,Variogram ok,0.6
+gpytorch,gpytorch,1.15.2,OK,GP 5 steps ok,2.18
+pyro,pyro,1.9.2,OK,logp=-0.919,0.0
+pymc,pymc,6.5.0,OK,NUTS ok,0.82
+gstools,gstools,1.7.0,OK,SRF n=10,0.0
+geostatsmodels,geostatsmodels,,OK,import ok,0.0
+lasio,lasio,0.34,OK,write ok,0.0
+scipy.optimize,scipy,1.16.3,OK,a=1.99,0.0
+GPy,GPy,1.16.0,OK,GPRegression ok,0.06
+numba,numba,0.68.1,OK,jit=5.260,0.04
+jupyter (nbformat),nbformat,5.11.1,OK,import ok,0.01
+mayavi,mayavi,4.9.0,OK,import ok (GUI needs display),0.0
+napari,napari,0.10.0,OK,import ok (GUI needs display),0.0
+streamlit,streamlit,1.68.0,OK,import ok,0.18
+pyproj,pyproj,3.8.0,OK,import ok,0.02
