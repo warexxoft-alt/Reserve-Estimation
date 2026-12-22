@@ -1,0 +1,59 @@
+CLIENT                       Shell Petroleum Development Company         
+WELL                         Soku 13 Re-Drill                            
+AREA                         Nigeria                                     
+CONTRACTOR                   Baker Atlas                                 
+SURVEY DATE                  17 APRIL 2011                                            
+SURVEY UNITS                 FT                                          
+RCVR REF. ELEVATION            50.70 FT ABOVE SEA LEVEL                  
+DATUM ELEVATION                 0.00 FT ABOVE SEA LEVEL                  
+KB ELEVATION                    0.00 FT ABOVE SEA LEVEL                  
+WELL ELEVATION                 50.70 FT ABOVE SEA LEVEL                  
+DATUM CORRECT. VELOCITY      5000.00 FT/SEC                              
+SOURCE TYPE                  1x150cu in Sleeve Gun IIB                   
+GEOPHONE TYPE                ANALOG                                      
+SAMPLE RATE                     1.00 MSEC                                
+WELL CASING                                                              
+                                                                         
+                                                                         
+Shell Petroleum Development Company                                      
+WELL                         Soku 13 Re-Drill                            
+                                                                         
+DIRECTIONAL SURVEY                                                       
+CONTRACTOR                   Baker Atlas                                 
+SURVEY DATE                  17 APRIL 2011                                            
+REFERENCE ELEVATION          50.70 FT ABOVE SEA LEVEL                  
+                                                                         
+                                                                         
+  MEASURED      INCLINATION   AZIMUTH    VERTICAL   NORTH-SOUTH  EAST-WEST  
+    DEPTH         ANGLE        ANGLE      DEPTH      COORD.       COORD. 
+  REF.=50.7FT               (FROM NORTH)            NORTH = +    EAST = +
+                                                                         
+    (FT)          (DEG)        (DEG)       (FT)         (FT)        (FT) 
+                                                                         
+      0.00         0.00          0.00         0.00        0.00       0.00 
+  10560.90         1.75        265.83     10559.67     -109.81     118.11 
+  10597.98         4.36        226.04    10596.70     -110.62     116.31 
+  10690.45         3.13        215.65    10688.97     -115.19     112.36 
+  10786.88         6.42        231.34    10785.06     -121.01     106.83 
+  10973.29         9.77        235.00    10969.62     -136.75      85.82 
+  11069.55         9.08        234.80    11064.58     -145.81      72.93 
+  11161.92        10.64        233.59    11155.58     -155.07      60.10 
+  11259.48         8.33        237.81    11251.81     -164.13      46.82 
+  11354.03         6.55        243.67    11345.56     -170.11      36.14 
+  11449.22         4.49        249.73    11440.31     -173.73      27.73 
+  11545.60         2.03        270.78    11536.54     -174.66      22.32 
+  11640.45         1.21        279.00    11631.35     -174.43      19.65 
+  12024.10         0.19        255.99    12014.97     -174.63      14.97 
+  12305.67         0.93        317.77    12296.53     -173.84      12.34 
+  12495.02         4.72          5.40    12485.65     -182.69      15.28 
+  12590.54         0.26        268.83    12581.08     -185.73      18.11 
+  12685.87         0.38        207.33    12676.40     -186.01      17.66 
+  12770.31         1.78        245.91    12760.83     -187.11      16.50 
+  12930.95         3.27        273.98    12921.31     -188.34       9.53 
+  13120.81         3.83        283.63    13110.81     -186.54      -2.09 
+  13214.75         4.53        290.33    13204.50     -184.54      -8.63 
+  13405.64         5.02        303.50    13394.73     -177.35     -22.80 
+  13518.69         5.70        307.48    13507.28     -171.22     -31.40 
+  13558.00         5.80        307.48    13546.39     -168.82     -34.53 
+                                                                         
+                                                                         

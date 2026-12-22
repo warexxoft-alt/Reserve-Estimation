@@ -1,0 +1,30 @@
+{
+ "admin": {
+  "pw": {
+   "salt": "19045a15633891f47fa60670fd5f873c",
+   "hash": "90f70555b3d816a210bf8ddd6c48846dd593a497b4cc0d4624649830de628974",
+   "iters": 600000
+  },
+  "role": "admin",
+  "full_name": "Soku Admin",
+  "created": "2026-12-20T21:30:29+00:00",
+  "fails": 0,
+  "locked_until": 0,
+  "active": true,
+  "last_login": "2026-12-22T05:00:26+00:00"
+ },
+ "dickson": {
+  "pw": {
+   "salt": "d0dee678265effd1df2f5b8c072f6e08",
+   "hash": "d43908745ac89868f5fe171fc71fe1e984191a4e32eaaeb1432776d8cecc0cad",
+   "iters": 600000
+  },
+  "role": "viewer",
+  "full_name": "Dickson Addah",
+  "created": "2026-12-22T05:01:40+00:00",
+  "fails": 0,
+  "locked_until": 0,
+  "active": true,
+  "last_login": "2026-12-22T05:03:06+00:00"
+ }
+}
