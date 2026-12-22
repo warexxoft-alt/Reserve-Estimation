@@ -1,0 +1,8 @@
+[    12s] S1 Random 3 0 best ExtraTrees 3.203
+[    38s] S1 Random 5 0 best ExtraTrees 3.044
+[    99s] S1 Random 10 0 best ExtraTrees 3.001
+[   109s] S1 Blocked 3 10 best Hybrid-Physics 5.415
+[   134s] S1 Blocked 5 0 best Hybrid-Avg 4.16
+[   157s] S1 Blocked 5 10 best Hybrid-Avg 4.382
+[   173s] S1 Blocked 5 30 best Hybrid-Physics 5.433
+[   231s] S1 Blocked 10 10 best ExtraTrees 4.193

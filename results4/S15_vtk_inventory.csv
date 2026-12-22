@@ -1,0 +1,7 @@
+file,kind,points,cells,arrays,size_kB
+SOKU_13.vtp,PolyData,23,22,"RHOB, MD_ft",3.6
+SOKU_26.vtp,PolyData,26003,26002,"RHOB, MD_ft",394.2
+SOKU_30.vtp,PolyData,26002,26001,"RHOB, MD_ft",417.5
+SOKU_32.vtp,PolyData,24403,24402,"RHOB, MD_ft",386.7
+wells.vtm,MultiBlock,0,0,,0.5
+synthetic_volume.vti,ImageData,38125,34560,amplitude,206.2

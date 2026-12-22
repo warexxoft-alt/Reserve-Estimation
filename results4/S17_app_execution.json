@@ -1,0 +1,109 @@
+{
+ "initial": {
+  "exc": 0,
+  "err": [],
+  "tables": 7,
+  "widgets": {
+   "buttons": 6,
+   "selects": 7,
+   "sliders": 14,
+   "multiselect": 3,
+   "checkbox": 2,
+   "radio": 2
+  }
+ },
+ "Build synthetic 3D volume \u2192 SEG-Y \u2192 ZFP": {
+  "exc": 0,
+  "err": [],
+  "tables": 7,
+  "widgets": {
+   "buttons": 6,
+   "selects": 7,
+   "sliders": 14,
+   "multiselect": 3,
+   "checkbox": 2,
+   "radio": 2
+  }
+ },
+ "Run benchmark": {
+  "exc": 0,
+  "err": [],
+  "tables": 13,
+  "widgets": {
+   "buttons": 6,
+   "selects": 10,
+   "sliders": 15,
+   "multiselect": 3,
+   "checkbox": 2,
+   "radio": 2
+  }
+ },
+ "Run leave-one-well-out": {
+  "exc": 0,
+  "err": [],
+  "tables": 15,
+  "widgets": {
+   "buttons": 6,
+   "selects": 10,
+   "sliders": 15,
+   "multiselect": 3,
+   "checkbox": 2,
+   "radio": 2
+  }
+ },
+ "Run probabilistic models": {
+  "exc": 0,
+  "err": [],
+  "tables": 16,
+  "widgets": {
+   "buttons": 6,
+   "selects": 10,
+   "sliders": 15,
+   "multiselect": 3,
+   "checkbox": 2,
+   "radio": 2
+  }
+ },
+ "Fit variograms (scikit-gstat, GSTools, geostatsmodels) and krige (PyKrige)": {
+  "exc": 0,
+  "err": [],
+  "tables": 17,
+  "widgets": {
+   "buttons": 6,
+   "selects": 10,
+   "sliders": 15,
+   "multiselect": 3,
+   "checkbox": 2,
+   "radio": 2
+  }
+ },
+ "Build well-path .vtp/.vtm and a PNG": {
+  "exc": 0,
+  "err": [],
+  "tables": 16,
+  "widgets": {
+   "buttons": 6,
+   "selects": 10,
+   "sliders": 15,
+   "multiselect": 3,
+   "checkbox": 2,
+   "radio": 2
+  }
+ },
+ "_tabs": [
+  "Guide",
+  "Data & QC",
+  "Petrophysics",
+  "Rock physics & seismic",
+  "ML benchmark",
+  "Significance & GOF",
+  "Uncertainty & reserves",
+  "Visualisation 1D\u20139D",
+  "Industry benchmark",
+  "Libraries",
+  "References",
+  "Multi-well & cross-well",
+  "Probabilistic & Bayesian",
+  "Geostatistics & VTK"
+ ]
+}

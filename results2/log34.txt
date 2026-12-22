@@ -1,0 +1,19 @@
+[    25s] S3 done
+[    47s] S3 rep 0
+[    67s] S3 rep 1
+[    87s] S3 rep 2
+[   108s] S3 rep 3
+[   129s] S3 rep 4
+[   149s] S3 rep 5
+[   169s] S3 rep 6
+[   188s] S3 rep 7
+[   209s] S3 rep 8
+[   229s] S3 rep 9
+[   237s] S4 LC
+[   275s] S4 UNet 20 6.458
+[   282s] S4 UNet 60 6.284
+[   295s] S4 UNet 120 6.801
+[   299s] S4 FNO 20 6.548
+[   306s] S4 FNO 60 6.304
+[   322s] S4 FNO 120 6.283
+[   322s] ALL DONE
